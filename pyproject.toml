@@ -1,0 +1,15 @@
+[project]
+name = "youtube-as-storage"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "base45>=0.4.4",
+    "ffmpeg-python>=0.2.0",
+    "numpy>=2.4.2",
+    "opencv-python>=4.13.0.92",
+    "qrcode[pil]>=8.2",
+    "qrlyzer>=0.2.8",
+    "yt-dlp>=2026.2.4",
+]
